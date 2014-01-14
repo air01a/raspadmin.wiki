@@ -4,7 +4,8 @@ At each startup, raspadmin checks the directory "module" to check for directory,
 
 
 # Class design
-`from .. import WebStructure
+`
+from .. import WebStructure
 
 class WebAbstract:
         def __init__(self, conf):
@@ -20,7 +21,8 @@ class WebAbstract:
                 raise NotImplementedError()
 
         def priority(self):
-                return None`
+                return None
+`
 
 # The http_context var
 
