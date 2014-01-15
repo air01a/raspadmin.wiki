@@ -5,7 +5,7 @@ At each startup, raspadmin checks the directory "module" to check for directory,
 
 # Class design
 `from .. import WebStructure
-`class WebAbstract:
+class WebAbstract:
         def __init__(self, conf):
                 raise NotImplementedError()
 
