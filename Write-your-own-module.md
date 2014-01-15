@@ -4,11 +4,10 @@ At each startup, raspadmin checks the directory "module" to check for directory,
 
 
 # Class design
-`
-from .. import WebStructure
+`from .. import WebStructure`
 
-class WebAbstract:
-        def __init__(self, conf):
+`class WebAbstract:`
+`        def __init__(self, conf):
                 raise NotImplementedError()
 
         def get_html(self,http_context):
