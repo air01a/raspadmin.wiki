@@ -4,9 +4,11 @@
 
 ```git clone https://github.com/air01a/rpi_admin.git
 cd rpi_admin
-sudo ./installer```
+sudo ./installer
+```
 
-```The software will install all needed packages, and will ask you few question :
+The software will install all needed packages, and will ask you few question :
+```
 Please enter the default home directory for user [ /opt/raspadmin ] :
 Please enter the port [ 443 ] :
 Use SSL [y/n] :
