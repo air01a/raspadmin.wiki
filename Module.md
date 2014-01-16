@@ -1,6 +1,6 @@
 # GPIO
 
-This module allow you to control your GPIO pin through the Web Interface. There is no special requirement to install it. 
+This module allows you to control your GPIO pins through the Web Interface. There is no special requirement to install it. 
 
 [Learn More](https://github.com/air01a/raspadmin/wiki/GPIO)
 
@@ -13,13 +13,13 @@ MiniDLNA is server software with the aim of being fully compliant with DLNA/UPnP
 
 # NasUser & NasShare
 
-This modules are made to simplify the creation of Samba CIFS Share. This share are accessible by windows station, allowing you to partage files easily on your network.
+This modules are made to simplify the creation of Samba CIFS Share. These shares are accessible by windows station, allowing you to partage files easily on your network.
 
 **Samba must be installed**
 [Learn More](https://github.com/air01a/raspadmin/wiki/NAS)
 
 # PyLoad
-This module is an simple interface to manage the pyload server client. 
+This module is an simple interface to manage the pyload server. 
 
 pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).
 Despite its strict restriction it is packed full of features just like webinterface, captcha recognition, unrar and much more. 
