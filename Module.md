@@ -9,6 +9,7 @@ This module give you the ability to manager the free software minidlna.
 MiniDLNA is server software with the aim of being fully compliant with DLNA/UPnP clients. The MiniDNLA daemon serves media files (music, pictures, and video) to clients on a network. Example clients include applications such as totem and xbmc, and devices such as portable media players, Smartphones, Televisions, and gaming systems (such as PS3 and Xbox 360).
 
 **MiniDlna must be installed**
+
 [Learn More](https://github.com/air01a/raspadmin/wiki/MINIDLNA)
 
 # NasUser & NasShare
@@ -16,6 +17,7 @@ MiniDLNA is server software with the aim of being fully compliant with DLNA/UPnP
 This modules are made to simplify the creation of Samba CIFS Share. These shares are accessible by windows station, allowing you to partage files easily on your network.
 
 **Samba must be installed**
+
 [Learn More](https://github.com/air01a/raspadmin/wiki/NAS)
 
 # PyLoad
@@ -25,6 +27,7 @@ pyLoad is a fast, lightweight and full featured download manager for many One-Cl
 Despite its strict restriction it is packed full of features just like webinterface, captcha recognition, unrar and much more. 
 
 **PyLoad must be installed**
+
 [Learn More](https://github.com/air01a/raspadmin/wiki/PYLOAD)
 
 # Gateone
@@ -32,4 +35,5 @@ This module just presents an interface to the GateOne Web SSH client program.
 
 Gate One is a web-based Terminal Emulator and SSH client that brings the power of the command line to the web. It requires no browser plugins and is built on top of a powerful plugin system that allows every aspect of its appearance and functionality to be customized.
 **GateOne must be installed**
+
 [Learn More](https://github.com/air01a/raspadmin/wiki/GATEONE)
