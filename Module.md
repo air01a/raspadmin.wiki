@@ -2,7 +2,7 @@
 
 This module allows you to control your GPIO pins through the Web Interface. There is no special requirement to install it. 
 
-<img style="float:right" src="http://www.parlonssecurite.com/raspadmin/gpio_small.PNG" />
+<img style="float:right" src="http://www.parlonssecurite.com/raspadmin/gpio_small.PNG" /><br />
 ![GPIO](http://www.parlonssecurite.com/raspadmin/gpio_small.PNG)
 [Learn More](https://github.com/air01a/raspadmin/wiki/GPIO)
 
