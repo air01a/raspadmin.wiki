@@ -2,7 +2,8 @@
 
 ## Install the software
 
-```git clone https://github.com/air01a/rpi_admin.git
+```
+git clone https://github.com/air01a/rpi_admin.git
 cd raspadmin
 sudo ./installer
 ```
@@ -69,3 +70,6 @@ By default, only the user pi is authorized to use the webinterface. You can conf
 
 Just use your browser to go the the URL https://raspberrypiadressorip:portdefined
 
+## Install more modules
+
+Please go to the page [modules wikipage](https://github.com/air01a/raspadmin/wiki/Module).
