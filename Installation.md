@@ -12,7 +12,8 @@ The software will install all needed packages, and will ask you few question :
 Please enter the default home directory for user [ /opt/raspadmin ] :
 Please enter the port [ 443 ] :
 Use SSL [y/n] :
-Do you have your own certificate [y/n] :```
+Do you have your own certificate [y/n] :
+```
 
 If you decide to use your own certificate, the installer will ask you the path to the certificate and the key. Otherwise, it will generates you a self-signed certificate, that will be used for the SSL server. In this case, your browser will warn you each time your try to connect...
 
