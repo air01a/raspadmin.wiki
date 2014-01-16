@@ -59,8 +59,13 @@ The installer will display the list of the available module and will ask you if 
 Please visit the [modules wikipage](https://github.com/air01a/raspadmin/wiki/Module) to understand what are the roles of the different modules, and theirs requirements...
 
 
-## Run it
+## Run it...
 
 `sudo service raspadmin start`
 
 By default, only the user pi is authorized to use the webinterface. You can configure this in the file /etc/raspadmin/raspadmin.conf.
+
+## And use it...
+
+Just use your browser to go the the URL https://raspberrypiadressorip:portdefined
+
