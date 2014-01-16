@@ -1,32 +1,27 @@
 # raspadmin Installation guide
 
-## Install debian package
-
-`sudo apt-get install python-pip python-dev`
-
-## Install python packages
-
-`sudo pip install quik`
-
-`sudo pip install netifaces`
-
-`sudo pip install RPi.GPIO`
-
-## Install the latest psutil
-
-Download the last version of psutil available at the address https://code.google.com/p/psutil/ (currently, the version is 1.2.1)
-
-`wget --no-check-certificate https://code.google.com/p/psutil/psutil-1.2.1.tar.gz
-tar xzf psutil-1.2.1.tar.gz
-cd psutil-1.2.1
-python setup.py build
-sudo python setup.py install`
-
 ## Install the software
 
-`git clone https://github.com/air01a/rpi_admin.git
+```git clone https://github.com/air01a/rpi_admin.git
 cd rpi_admin
-sudo ./installer`
+sudo ./installer```
+
+```The software will install all needed packages, and will ask you few question :
+Please enter the default home directory for user [ /opt/raspadmin ] :
+Please enter the port [ 443 ] :
+Use SSL [y/n] :
+Do you have your own certificate [y/n] :```
+
+If you decide to use your own certificate, the installer will ask you the path to the certificate and the key. Otherwise, it will generates you a self-signed certificate, that will be used for the SSL server. In this case, your browser will warn you each time your try to connect...
+
+At the end of the installation, the webinterface only permit to see the raspberry pi status. If you want to add more modules, follow this procedure :
+```cd modules
+./installer
+```
+
+The installer will display the list of the available module and will ask you if you want to install them. 
+Please visit the [modules wikipage](https://github.com/air01a/raspadmin/wiki/Module) to understand what are the roles of the different modules, and theirs requirements...
+
 
 ## Run it
 
