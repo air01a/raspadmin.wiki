@@ -1,17 +1,35 @@
 # GPIO
 
 This module allow you to control your GPIO pin through the Web Interface. There is no special requirement to install it. 
-![GPIO](https://github.com/air01a/raspadmin/wiki/GPIO)
 
+[Learn More](https://github.com/air01a/raspadmin/wiki/GPIO)
 
 # minidlna
+This module give you the ability to manager the free software minidlna.
+MiniDLNA is server software with the aim of being fully compliant with DLNA/UPnP clients. The MiniDNLA daemon serves media files (music, pictures, and video) to clients on a network. Example clients include applications such as totem and xbmc, and devices such as portable media players, Smartphones, Televisions, and gaming systems (such as PS3 and Xbox 360).
 
-# nasshare
+**MiniDlna must be installed**
+[Learn More](https://github.com/air01a/raspadmin/wiki/minidlna)
 
-# nasusers
+# nasuser & nasshare
+
+This modules are made to simplify the creation of Samba CIFS Share. This share are accessible by windows station, allowing you to partage files easily on your network.
+
+**Samba must be installed**
+[Learn More](https://github.com/air01a/raspadmin/wiki/nas)
 
 # pyload
+This module is an simple interface to manage the pyload server client. 
 
+pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).
+Despite its strict restriction it is packed full of features just like webinterface, captcha recognition, unrar and much more. 
+
+**PyLoad must be installed**
+[Learn More](https://github.com/air01a/raspadmin/wiki/pyload)
 
 # Gateone
+This module just presents an interface to the GateOne Web SSH client program. 
 
+Gate One is a web-based Terminal Emulator and SSH client that brings the power of the command line to the web. It requires no browser plugins and is built on top of a powerful plugin system that allows every aspect of its appearance and functionality to be customized.
+**GateOne must be installed**
+[Learn More](https://github.com/air01a/raspadmin/wiki/gateone)
