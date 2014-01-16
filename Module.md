@@ -1,8 +1,10 @@
 # GPIO
 
 This module allows you to control your GPIO pins through the Web Interface. There is no special requirement to install it. 
-
+![GPIO](http://www.parlonssecurite.com/raspadmin/gpio_small.PNG)
 [Learn More](https://github.com/air01a/raspadmin/wiki/GPIO)
+
+***
 
 # MiniDLNA
 This module give you the ability to manager the free software minidlna.
@@ -12,6 +14,7 @@ MiniDLNA is server software with the aim of being fully compliant with DLNA/UPnP
 
 [Learn More](https://github.com/air01a/raspadmin/wiki/MINIDLNA)
 
+***
 # NasUser & NasShare
 
 This modules are made to simplify the creation of Samba CIFS Share. These shares are accessible by windows station, allowing you to partage files easily on your network.
@@ -20,6 +23,7 @@ This modules are made to simplify the creation of Samba CIFS Share. These shares
 
 [Learn More](https://github.com/air01a/raspadmin/wiki/NAS)
 
+***
 # PyLoad
 This module is an simple interface to manage the pyload server. 
 
@@ -30,6 +34,7 @@ Despite its strict restriction it is packed full of features just like webinterf
 
 [Learn More](https://github.com/air01a/raspadmin/wiki/PYLOAD)
 
+***
 # Gateone
 This module just presents an interface to the GateOne Web SSH client program. 
 
