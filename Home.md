@@ -7,21 +7,21 @@ See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installati
 
 ## Authentication
 You can connect to the interface using your pi account:
-![status](http://www.parlonssecurite.com/raspadmin/intlogin.PNG)
+<center>![status](http://www.parlonssecurite.com/raspadmin/intlogin.PNG)</center>
 ## See the raspberry pi status
 The status page give your information about the device, like the CPU load, the memory usage, the frequency, the temperature, ...
-![status](http://www.parlonssecurite.com/raspadmin/intstatus.PNG)
+<center>![status](http://www.parlonssecurite.com/raspadmin/intstatus.PNG)</center>
 
 ## Administrate the GPIO
-![status](http://www.parlonssecurite.com/raspadmin/intgpio.PNG)
+<center>![status](http://www.parlonssecurite.com/raspadmin/intgpio.PNG)</center>
 You can configure the pin mode (INPUT or OUTPUT), and see and set the level of the pin (HIGH or LOW) :
-![status](http://www.parlonssecurite.com/raspadmin/intgpio2.PNG)
+<center>![status](http://www.parlonssecurite.com/raspadmin/intgpio2.PNG)</center>
 
 ## Add samba share
 You can administrate specific samba user for your share through the web interface:
-![status](http://www.parlonssecurite.com/raspadmin/intuser.PNG)
+<center>![status](http://www.parlonssecurite.com/raspadmin/intuser.PNG)</center>
 And add or remove share, with permission:
-![status](http://www.parlonssecurite.com/raspadmin/intshare.PNG)
+<center>![status](http://www.parlonssecurite.com/raspadmin/intshare.PNG)</center>
 
 ## Other modules
 
