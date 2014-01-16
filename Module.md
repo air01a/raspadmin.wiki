@@ -3,7 +3,6 @@
 This module allows you to control your GPIO pins through the Web Interface. There is no special requirement to install it. 
 
 <center>![GPIO](http://www.parlonssecurite.com/raspadmin/gpio_small.PNG)</center><br />
-![GPIO](http://www.parlonssecurite.com/raspadmin/gpio_small.PNG)
 [Learn More](https://github.com/air01a/raspadmin/wiki/GPIO)
 
 ***
@@ -11,7 +10,7 @@ This module allows you to control your GPIO pins through the Web Interface. Ther
 # MiniDLNA
 This module give you the ability to manager the free software minidlna.
 MiniDLNA is server software with the aim of being fully compliant with DLNA/UPnP clients. The MiniDNLA daemon serves media files (music, pictures, and video) to clients on a network. Example clients include applications such as totem and xbmc, and devices such as portable media players, Smartphones, Televisions, and gaming systems (such as PS3 and Xbox 360).
-
+<center>![GPIO](http://www.parlonssecurite.com/raspadmin/minidlnasmall.PNG)</center><br />
 **MiniDlna must be installed**
 
 [Learn More](https://github.com/air01a/raspadmin/wiki/MINIDLNA)
@@ -22,7 +21,8 @@ MiniDLNA is server software with the aim of being fully compliant with DLNA/UPnP
 This modules are made to simplify the creation of Samba CIFS Share. These shares are accessible by windows station, allowing you to partage files easily on your network.
 
 **Samba must be installed**
-
+<center>![GPIO](http://www.parlonssecurite.com/raspadmin/nasusersmall.PNG)<br />
+![GPIO](http://www.parlonssecurite.com/raspadmin/nassharesmall.PNG)</center><br />
 [Learn More](https://github.com/air01a/raspadmin/wiki/NAS)
 
 ***
@@ -33,7 +33,7 @@ pyLoad is a fast, lightweight and full featured download manager for many One-Cl
 Despite its strict restriction it is packed full of features just like webinterface, captcha recognition, unrar and much more. 
 
 **PyLoad must be installed**
-
+<center>![GPIO](http://www.parlonssecurite.com/raspadmin/pyload_small.PNG)</center><br />
 [Learn More](https://github.com/air01a/raspadmin/wiki/PYLOAD)
 
 ***
