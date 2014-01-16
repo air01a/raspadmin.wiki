@@ -3,9 +3,9 @@
 RaspAdmin is a web interface made for Raspberry Pi device. You can use it to manage the GPIO ports, and to configure some SAMBA (CIFS) share, making of your raspberry pi the cheapest NAS available on the market ! 
 And the best for the end, it is totally free :)
 
-See the [Installation guide](https://github.com/air01a/rpi_admin/wiki/Installation)
+See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installation)
 
-## See the raspberry pi status
+## Authentication
 You can connect to the interface using your pi account:
 ![status](http://www.parlonssecurite.com/raspadmin/intlogin.PNG)
 ## See the raspberry pi status
@@ -22,3 +22,8 @@ You can administrate specific samba user for your share through the web interfac
 ![status](http://www.parlonssecurite.com/raspadmin/intuser.PNG)
 And add or remove share, with permission:
 ![status](http://www.parlonssecurite.com/raspadmin/intshare.PNG)
+
+## Other modules
+
+The complete list of available modules is on this page :
+[Module List](https://github.com/air01a/raspadmin/wiki/Module)
