@@ -10,8 +10,9 @@ This module allows you to control your GPIO pins through the Web Interface. Ther
 # MiniDLNA
 This module give you the ability to manager the free software minidlna.
 MiniDLNA is server software with the aim of being fully compliant with DLNA/UPnP clients. The MiniDNLA daemon serves media files (music, pictures, and video) to clients on a network. Example clients include applications such as totem and xbmc, and devices such as portable media players, Smartphones, Televisions, and gaming systems (such as PS3 and Xbox 360).
-<center>![GPIO](http://www.parlonssecurite.com/raspadmin/minidlnasmall.PNG)</center><br />
 **MiniDlna must be installed**
+
+<center>![GPIO](http://www.parlonssecurite.com/raspadmin/minidlnasmall.PNG)</center><br />
 
 [Learn More](https://github.com/air01a/raspadmin/wiki/MINIDLNA)
 
