@@ -5,6 +5,10 @@ And the best for the end, it is totally free :)
 
 See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installation)
 
+# Menu
+
+<center><a href="https://github.com/air01a/raspadmin/wiki/Installation"><img src="http://www.parlonssecurite.com/raspadmin/installation.png"></a>
+</center>
 ## Authentication
 You can connect to the interface using your pi account:
 <center>![status](http://www.parlonssecurite.com/raspadmin/intlogin.PNG)</center>
