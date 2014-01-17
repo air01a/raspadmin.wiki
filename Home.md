@@ -13,6 +13,9 @@ See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installati
 <a href="https://github.com/air01a/raspadmin/wiki/Module"><img src="http://www.parlonssecurite.com/raspadmin/modules.png"></a>
 
 
+<a href="https://github.com/air01a/raspadmin/wiki/Security"><img src="http://www.parlonssecurite.com/raspadmin/security.png"></a>
+
+
 <a href="https://github.com/air01a/raspadmin/wiki/Write-your-own-module"><img src="http://www.parlonssecurite.com/raspadmin/dev.png"></a>
 </center>
 ## Authentication
