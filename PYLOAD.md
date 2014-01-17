@@ -12,18 +12,20 @@
 
 
 ## Installation of pyload
+
+### Installation of needed package
 ```
 sudo apt-get install python-crypto python-pycurl python-imaging python-qt4 tesseract-ocr liblept3 unrar-free spidermonkey-bin
 sudo pip install pyopenssl
 ```
-
+### Download package
 ```
 cd /tmp
 wget http://download.pyload.org/pyload-v0.4.9-all.deb
 sudo dpkg -i pyload-v0.4.9-all.deb
 rm pyload-v0.4.9-all.deb
 ```
-
+### Configuration
 ```
 cd /usr/share/pyload/
 sudo ./pyLoadCore.py --setup
@@ -38,20 +40,17 @@ When you are ready for system check, hit enter.
 Python Version: OK
 pycurl: OK
 sqlite3: OK
-
 pycrypto: OK
 py-OpenSSL: OK
-
 py-imaging: OK
 tesseract: OK
-
 PyQt4: OK
-
 jinja2: OK
 beaker: OK
 JS engine: OK
+```
 
-
+```
 Continue with setup? ([y]/n):
 
 Do you want to change the config path? Current is /media/disk1/pyloadb
@@ -59,13 +58,16 @@ Change config path? (y/[n]):
 
 Do you want to configure login data and basic settings?
 Make basic setup? ([y]/n):
+```
 
-
+```
 The following logindata is valid for CLI, GUI and webinterface.
 Username [User]: **YOURUSER**
 Password: **YOURPASSWORD**
 Password (again): **YOURPASSWORD**
+```
 
+```
 External clients (GUI, CLI or other) need remote access to work over the network.
 However, if you only want to use the webinterface you may disable it to save ram.
 Enable remote access ([y]/n): y
