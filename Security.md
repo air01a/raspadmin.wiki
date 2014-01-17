@@ -18,22 +18,32 @@ To protect your from this kind of malicious activity, Raspadmin creates a second
 Since the remote attacker cannot guess this variable, he will not be able to forge the correct HTTP Form.
 
 ## GET and POST variables
-Many attacks are based on specially crafted GET and POST variables. This is known as injections attacks. For example, suppose that your application is waiting for an id (an integer) send through a get request :
+Many attacks are based on specially crafted GET and POST variables. This is known as injections attacks. For example, suppose that your application is waiting for an id (an integer) send through a get request :   
+```
 http://yoursite/id=3
+```
 And this application execute the following SQL query :
+```
 req=SQL("SELECT password FROM user WHERE id="+id).
+```
 If an attacker send an id that is not expected:
+```
 http://yoursite/id=3;UPDATE password SET password='toto'
+```
 The SQL query will be :
+```
 req=SQL("SELECT password FROM user WHERE id="+"3;UPDATE password SET password='toto'")
+```
 So, the SQL engine will execute the request:
+```
 SELECT password FROM user WHERE id=3;UPDATE password SET password='toto'
-
+```
 And all your users will now have the password 'toto'. This is not good at all !
 
 There is different ways to protect against this attack. The first is to use "SQL Prepared statement" and is related to developement. Another way is to check if the variable id is really an integer, and not something else.
 
 In raspadmin, all variables names must respect some rules. The first part of the variable must be its expected type, followed by an "_", and then the real name of the variable. 
-For example, the var "id_user" means the variable "user" with a type "ID". 
-Raspadmin will then validate that this variable is really an integer, and if not, will raise an error.
 
+For example, the var _"id_user"_ means the variable _"user"_ with a type _"ID"_. 
+
+Raspadmin will then validate that this variable is really an integer, and if not, will raise an error.
