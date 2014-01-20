@@ -20,9 +20,13 @@ gpio_number_=comment to show
 ```
 
 ## Usage
+Before using this module, you have to start it via the button "Start"
 
 ![GPIO1](http://www.parlonssecurite.com/raspadmin/gpio1.PNG)
+
+When the module is started, you should see an array with all available pins and theirs status :
 ![GPIO2](http://www.parlonssecurite.com/raspadmin/gpio2.PNG)
+
 ![GPIO3](http://www.parlonssecurite.com/raspadmin/gpio3.PNG)
 ![GPIO4](http://www.parlonssecurite.com/raspadmin/gpio4.PNG)
 ![GPIO5](http://www.parlonssecurite.com/raspadmin/gpio5.PNG)
