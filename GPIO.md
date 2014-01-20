@@ -1,13 +1,28 @@
 ## Description
-![GPIO1](http://www.parlonssecurite.com/raspadmin/gpio1.PNG)
-![GPIO2](http://www.parlonssecurite.com/raspadmin/gpio2.PNG)
-![GPIO3](http://www.parlonssecurite.com/raspadmin/gpio3.PNG)
-![GPIO4](http://www.parlonssecurite.com/raspadmin/gpio4.PNG)
-![GPIO5](http://www.parlonssecurite.com/raspadmin/gpio5.PNG)
+
+This module allow you to manage the GPIO pins of your raspberry pi.
+
 ## Requirement
 This module does not have special requirement. 
 
 ## Configuration
 
+You can configure the gpio module through the file /etc/raspadmin/gpio.conf. 
+```
+[GPIO]
+portavailable=4,17,18,21,22,23,24,25
+gpio4comment=Comment
+```
+The first parameter is "portavailable". Please do not modify it, as it could lead to broke your raspberry...
+If you want to display comments for some pin in the interface, you can do it by adding vars in the configuration file :
+```
+gpio_number_=comment to show
+```
+
 ## Usage
 
+![GPIO1](http://www.parlonssecurite.com/raspadmin/gpio1.PNG)
+![GPIO2](http://www.parlonssecurite.com/raspadmin/gpio2.PNG)
+![GPIO3](http://www.parlonssecurite.com/raspadmin/gpio3.PNG)
+![GPIO4](http://www.parlonssecurite.com/raspadmin/gpio4.PNG)
+![GPIO5](http://www.parlonssecurite.com/raspadmin/gpio5.PNG)
