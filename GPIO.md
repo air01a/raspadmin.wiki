@@ -26,7 +26,12 @@ Before using this module, you have to start it via the button "Start"
 
 When the module is started, you should see an array with all available pins and theirs status :
 ![GPIO2](http://www.parlonssecurite.com/raspadmin/gpio2.PNG)
-By default, all pins are in "INPUT" mode. That means that you cannot set a value to the pins, but you can see their states (state low means 0v applied to the pin, High means 5V). 
+
+By default, all pins are in "INPUT" mode. That means that you cannot set a value to the pins, but you can see their states (state low means 0v applied to the pin, High means 5V). ![GPIO4](http://www.parlonssecurite.com/raspadmin/gpio4.PNG)
+
+If you click on the button "Set to OUTPUT", you will be able to set a value to the pin:
+
 ![GPIO3](http://www.parlonssecurite.com/raspadmin/gpio3.PNG)
-![GPIO4](http://www.parlonssecurite.com/raspadmin/gpio4.PNG)
+
+When you have finished to play with the GPIO, please stop this module, this will reset all the pins. 
 ![GPIO5](http://www.parlonssecurite.com/raspadmin/gpio5.PNG)
