@@ -44,6 +44,6 @@ There is different ways to protect against this attack. The first is to use "SQL
 
 In raspadmin, all variables names must respect some rules. The first part of the variable must be its expected type, followed by an "_", and then the real name of the variable. 
 
-For example, the var _"id_user"_ means the variable _"user"_ with a type _"ID"_. 
+For example, the var "id_user" means the variable _"user"_ with a type _"ID"_. 
 
 Raspadmin will then validate that this variable is really an integer, and if not, will raise an error.
