@@ -37,6 +37,14 @@ Despite its strict restriction it is packed full of features just like webinterf
 <center>![GPIO](http://www.parlonssecurite.com/raspadmin/pyload_small.PNG)</center><br />
 [Learn More](https://github.com/air01a/raspadmin/wiki/PYLOAD)
 
+# NZBGet
+This module is an interface to manager the NZBGet server, which provides you a simple way to download file via News server.
+NZBGet is a cross-platform binary newsgrabber for nzb files, written in C++. It supports client/server mode, automatic par-check/-repair and web-interface. NZBGet requires low system resources and runs great on routers, NAS-devices and media players.
+
+**NZBGet must be installed**
+<center>![GPIO](http://www.parlonssecurite.com/raspadmin/nzbgetsmall.PNG)</center><br />
+[Learn More](https://github.com/air01a/raspadmin/wiki/PYLOAD)
+
 ***
 # Gateone
 This module just presents an interface to the GateOne Web SSH client program. 
