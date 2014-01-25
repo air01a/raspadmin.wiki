@@ -19,4 +19,15 @@ cat /etc/gateone/conf.d/30api_keys.conf
                 "YZmT2YTVhZDDsdqQsydsqdjkslqldjkqskldjqslkdjqsQSDZ": "OSsqlsSQkEZ1ENsdsqTg4MSQDSQWNissqaaaez"
             }
 ```
+
+/etc/raspadmin/gateone.conf
+```
+[GATEONE]
+port=443
+user=pi
+apikey=
+secret=
+autoconnectUrl=
+```
+
 ## Usage
