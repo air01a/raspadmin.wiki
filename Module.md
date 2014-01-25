@@ -6,6 +6,13 @@ This module allows you to control your GPIO pins through the Web Interface. Ther
 [Learn More](https://github.com/air01a/raspadmin/wiki/GPIO)
 
 ***
+# File Manager
+This module is a small interface to administrate your files on the raspberry pi. You can create dir, copy, move, download or upload files in a very simple way...
+
+<center>![GPIO](http://www.parlonssecurite.com/raspadmin/filemanager.PNG)</center><br />
+[Learn More](https://github.com/air01a/raspadmin/wiki/FILEMANAGER)
+
+***
 
 # MiniDLNA
 This module give you the ability to manager the free software minidlna.
@@ -43,7 +50,7 @@ NZBGet is a cross-platform binary newsgrabber for nzb files, written in C++. It 
 
 **NZBGet must be installed**
 <center>![GPIO](http://www.parlonssecurite.com/raspadmin/nzbgetsmall.PNG)</center><br />
-[Learn More](https://github.com/air01a/raspadmin/wiki/PYLOAD)
+[Learn More](https://github.com/air01a/raspadmin/wiki/NZBGET)
 
 ***
 # Gateone
