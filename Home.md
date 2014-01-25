@@ -31,7 +31,7 @@ You can configure the pin mode (INPUT or OUTPUT), and see and set the level of t
 <center>![status](http://www.parlonssecurite.com/raspadmin/intgpio2.PNG)</center>
 
 ## Manage your files
-<center>Create, upload, download, copy or move files through your browser.</center>
+Create, upload, download, copy or move files through your browser.
 <center>![status](http://www.parlonssecurite.com/raspadmin/filemanager.PNG)</center>
 
 ## Add samba share
