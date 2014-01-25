@@ -9,7 +9,7 @@ This module allows you to control your GPIO pins through the Web Interface. Ther
 # File Manager
 This module is a small interface to administrate your files on the raspberry pi. You can create dir, copy, move, download or upload files in a very simple way...
 
-<center>![GPIO](http://www.parlonssecurite.com/raspadmin/filemanager.PNG)</center><br />
+<center>![GPIO](http://www.parlonssecurite.com/raspadmin/filemanagersmall.PNG)</center><br />
 [Learn More](https://github.com/air01a/raspadmin/wiki/FILEMANAGER)
 
 ***
