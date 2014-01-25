@@ -30,6 +30,9 @@ The status page give your information about the device, like the CPU load, the m
 You can configure the pin mode (INPUT or OUTPUT), and see and set the level of the pin (HIGH or LOW) :
 <center>![status](http://www.parlonssecurite.com/raspadmin/intgpio2.PNG)</center>
 
+## Manage your files
+<center>![status](http://www.parlonssecurite.com/raspadmin/filemanager.png)</center>
+
 ## Add samba share
 You can administrate specific samba user for your share through the web interface:
 <center>![status](http://www.parlonssecurite.com/raspadmin/intuser.PNG)</center>
