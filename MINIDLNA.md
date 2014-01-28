@@ -37,7 +37,7 @@ If the service is already started, the application will let you stop it or reloa
 
 <center>![minidlna3](http://www.parlonssecurite.com/raspadmin/minidlna3.PNG)</center>
 
-The main windows show you all shares, and give you the possibility to delete them :
+The main window show you all shares, and give you the possibility to delete them :
 
 ![minidlna4](http://www.parlonssecurite.com/raspadmin/minidlna4.PNG)
 
