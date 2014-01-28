@@ -36,5 +36,10 @@ You can start the service with the button :
 If the service is already started, the application will let you stop it or reload it (very usefull for reloading the configuration after making some change) :
 
 <center>![minidlna3](http://www.parlonssecurite.com/raspadmin/minidlna3.PNG)</center>
+
+The main windows show you all shares, and give you the possibility to delete them :
+
 ![minidlna4](http://www.parlonssecurite.com/raspadmin/minidlna4.PNG)
-![minidlna5](http://www.parlonssecurite.com/raspadmin/minidlna5.PNG)
+
+If you click on the button "Add Share", you will be able to browse the file directory. Where you will be in the good directory, just select the type of share you want to add (Music, Video, Photo or All) and click on the button "Share it":
+<center>![minidlna5](http://www.parlonssecurite.com/raspadmin/minidlna5.PNG)</center>
