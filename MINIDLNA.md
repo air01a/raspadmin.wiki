@@ -33,7 +33,8 @@ There is not a lot of thing to say about this module.
 You can start the service with the button :
 <center>![minidlna2](http://www.parlonssecurite.com/raspadmin/minidlna2.PNG)</center>
 
-If the service is already started, the application will let you stop it or 
-![minidlna3](http://www.parlonssecurite.com/raspadmin/minidlna3.PNG)
+If the service is already started, the application will let you stop it or reload it (very usefull for reloading the configuration after making some change) :
+
+<center>![minidlna3](http://www.parlonssecurite.com/raspadmin/minidlna3.PNG)</center>
 ![minidlna4](http://www.parlonssecurite.com/raspadmin/minidlna4.PNG)
 ![minidlna5](http://www.parlonssecurite.com/raspadmin/minidlna5.PNG)
