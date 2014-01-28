@@ -28,7 +28,7 @@ Normally, you do not have to change anything. If you want to edit some options o
 
 ## Usage
 There is not a lot of thing to say about this module. 
-![minidlna1](http://www.parlonssecurite.com/raspadmin/minidlna1.PNG)
+<center>![minidlna1](http://www.parlonssecurite.com/raspadmin/minidlna1.PNG)</center>
 
 You can start the service with the button :
 <center>![minidlna2](http://www.parlonssecurite.com/raspadmin/minidlna2.PNG)</center>
