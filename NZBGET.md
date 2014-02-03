@@ -25,7 +25,7 @@ The module shows you information about current download (speed average, queue, .
 ![NZ1](http://www.parlonssecurite.com/raspadmin/nzbget.PNG)
 
 If you want to add a download, you just have to click on this button :
-<p style="align: center">![NZ2](http://www.parlonssecurite.com/raspadmin/nzbget2.PNG)</p>
+![NZ2](http://www.parlonssecurite.com/raspadmin/nzbget2.PNG)
 
 A popup will ask you for a package name (this name will be used for naming the directory in which the downloaded file will be stored) and a NZB file. 
-<p style="align: center">![NZ3](http://www.parlonssecurite.com/raspadmin/nzbget3.PNG)</p>
+![NZ3](http://www.parlonssecurite.com/raspadmin/nzbget3.PNG)
