@@ -1,17 +1,38 @@
 ## Description
-![pyload1](http://www.parlonssecurite.com/raspadmin/pyload1.PNG)
-![pyload2](http://www.parlonssecurite.com/raspadmin/pyload2.PNG)
-![pyload3](http://www.parlonssecurite.com/raspadmin/pyload3.PNG)
-![pyload4](http://www.parlonssecurite.com/raspadmin/pyload4.PNG)
-![pyload5](http://www.parlonssecurite.com/raspadmin/pyload5.PNG)
+This module is an simple interface to manage the pyload server.
+
+pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router). Despite its strict restriction it is packed full of features just like webinterface, captcha recognition, unrar and much more.
+
 ## Requirement
 
-This module is just a frontend for pyload, so Pyload must be installed. See the end of this page for installaing pealo
+This module is just a frontend for pyload, so Pyload must be installed. See the end of this page for installing pyload with the correct configuration.
+
 ## Configuration
+
+The configuration file is located in /etc/raspadmin/pyload.conf. In theory, if you do not change the default pyload configuration, you juste have to fillin your user and your password in this file: 
+```
+[PYLOAD]
+baseurl=http://127.0.0.1:8000/api/
+login=**yourlogin**
+password=**yourpassword**
+start=service pyload start
+stop=service pyload stop
+```
+
 
 ## Usage
 
 
+
+![pyload2](http://www.parlonssecurite.com/raspadmin/pyload2.PNG)
+
+![pyload3](http://www.parlonssecurite.com/raspadmin/pyload3.PNG)
+
+![pyload1](http://www.parlonssecurite.com/raspadmin/pyload1.PNG)
+
+![pyload4](http://www.parlonssecurite.com/raspadmin/pyload4.PNG)
+
+![pyload5](http://www.parlonssecurite.com/raspadmin/pyload5.PNG)
 ## Installation of pyload
 
 ### Installation of needed package
