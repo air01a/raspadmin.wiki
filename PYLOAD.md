@@ -22,17 +22,22 @@ stop=service pyload stop
 
 ## Usage
 
-
-
+The first part of the pyload module page show you the files that are currently beeing downloaded. 
 ![pyload2](http://www.parlonssecurite.com/raspadmin/pyload2.PNG)
 
+The next part allow you to see package states:
 ![pyload3](http://www.parlonssecurite.com/raspadmin/pyload3.PNG)
 
+The following button reset the state (restart the download) of a package :
+![pyload1](http://www.parlonssecurite.com/raspadmin/pyload4.PNG)
+And this button delete the package:
+![pyload5](http://www.parlonssecurite.com/raspadmin/pyload5.PNG)
+
+If you click on the button "Add package", a popup will be displayed :
 ![pyload1](http://www.parlonssecurite.com/raspadmin/pyload1.PNG)
 
-![pyload4](http://www.parlonssecurite.com/raspadmin/pyload4.PNG)
+On this popup, you can add a package by setting up its name, and fill in all the links.
 
-![pyload5](http://www.parlonssecurite.com/raspadmin/pyload5.PNG)
 ## Installation of pyload
 
 ### Installation of needed package
