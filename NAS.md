@@ -9,6 +9,18 @@ sudo apt-get install samba samba-common-bin
 
 ## Configuration
 
+```
+[SHARE]
+basedir=/media
+sambaconffile=/etc/samba/smb.conf
+workgroup=workgroup
+netbiosname=NAS
+serverdescription=NAS
+templateglobal=/etc/raspadmin/samba/global.tpl
+templateshare=/etc/raspadmin/samba/share.tpl
+dbfile=/etc/raspadmin/samba/smbdb
+```
+
 ## Usage
 ### User management
 
