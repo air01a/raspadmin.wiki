@@ -5,7 +5,7 @@ pyLoad is a fast, lightweight and full featured download manager for many One-Cl
 
 ## Requirement
 
-This module is just a frontend for pyload, so Pyload must be installed. See the end of this page for installing pyload with the correct configuration.
+This module is just a frontend of pyload, so Pyload must be installed. See the end of this page for installing pyload with the correct configuration.
 
 ## Configuration
 
