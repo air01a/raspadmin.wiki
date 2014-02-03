@@ -6,6 +6,7 @@
 ![pyload5](http://www.parlonssecurite.com/raspadmin/pyload5.PNG)
 ## Requirement
 
+This module is just a frontend for pyload, so Pyload must be installed. See the end of this page for installaing pealo
 ## Configuration
 
 ## Usage
