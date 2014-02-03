@@ -8,7 +8,8 @@ sudo apt-get install samba samba-common-bin
 ```
 
 ## Configuration
-
+The configuration file for this modules is /etc/raspadmin/nassamba.conf. Inside, you can define the workgroup, the netbios, ... Do not do modification on the file /etc/samba/smb.conf, this file will be overwritten by raspadmin. 
+For security reason, you can define a basedir. This basedir define a directory that you can use for cifs shares. By default, the basedir is /media, so all your mount point for external drive will be available for sharing. 
 ```
 [SHARE]
 basedir=/media
