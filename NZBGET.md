@@ -3,8 +3,10 @@
 This module is an interface to manager the NZBGet server, which provides you a simple way to download file via News server. NZBGet is a cross-platform binary newsgrabber for nzb files, written in C++. It supports client/server mode, automatic par-check/-repair and web-interface. NZBGet requires low system resources and runs great on routers, NAS-devices and media players.
 ## Requirement
 
-## Configuration
+This module is a frontend for NZBGet, so NZBGet must be installed. 
 
+## Configuration
+The configuration file is /etc/raspadmin/nzbget.conf. You must edit this file to set your nzbget user, password and protocol (http or https) as you defined it during nzbget installation. 
 
 ```
 [NZBGET]
@@ -19,8 +21,11 @@ stop=service nzbget stop
 
 ## Usage
 
+The module shows you information about current download (speed average, queue, ...): 
 ![NZ1](http://www.parlonssecurite.com/raspadmin/nzbget.PNG)
 
-![NZ2](http://www.parlonssecurite.com/raspadmin/nzbget2.PNG)
+If you want to add a download, you just have to click on this button :
+<center>![NZ2](http://www.parlonssecurite.com/raspadmin/nzbget2.PNG)</center>
 
-![NZ3](http://www.parlonssecurite.com/raspadmin/nzbget3.PNG)
+A popup will ask you for a package name (this name will be used for naming the directory in which the downloaded file will be stored) and a NZB file. 
+<center>![NZ3](http://www.parlonssecurite.com/raspadmin/nzbget3.PNG)</center>
