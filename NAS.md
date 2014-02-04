@@ -44,7 +44,11 @@ You can delete these users or modify theirs password with associated buttons.
 This page list all available shares. You can modify them or add a new one :
 ![share4](http://www.parlonssecurite.com/raspadmin/share4.PNG)
 
+If you add a new share, a popup will allow you to browse the file directory. When you are in the directory you want to share, just click on the button "Share it":
 
 ![share2](http://www.parlonssecurite.com/raspadmin/share2.PNG)
+
+Then, you have to set the name of the share, a comment (it will be display in Windows explorer), you can set different options and give the access to specific users (the first list is for Read Only, the second is for Write) :
 ![share3](http://www.parlonssecurite.com/raspadmin/share3.PNG)
 
+To add a user, select it on the left list, and click on "Add user". 
