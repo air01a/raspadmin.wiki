@@ -52,3 +52,21 @@ Then, you have to set the name of the share, a comment (it will be display in Wi
 ![share3](http://www.parlonssecurite.com/raspadmin/share3.PNG)
 
 To add a user, select it on the left list, and click on "Add user". 
+
+### Right management
+
+Managing system rights for this kinkd of access could be very difficult. If you have several users and you want them to be able to access, modify or delete all files in a share, even if it belongs to another users, it could be harmfull.
+
+For simplify it, all share users belong to the system group NAS. So you can use this group to manage all rights. For exemple, you want to share the directory /media/disk1, and allow all users that can access it to manage all files, whatever the owner is. The  first step is to set the group owner of this directory to the NAS group
+```
+cd /media
+chown pi:NAS -R disk1
+````
+Now, use chmod to force all files that will be created inside this directory to be own by the group NAS:
+```
+chmod g+rwxs disk1 
+```
+Then, you can use the setfacl utility to be sure that all files will have to correct rights :
+```
+setfacl -Rdm u::rwx,g::rwx,o::--- disk1
+```
