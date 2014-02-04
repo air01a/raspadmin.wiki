@@ -39,12 +39,12 @@ The page show you the list of all created users :
 ![user2](http://www.parlonssecurite.com/raspadmin/user2.PNG)
 
 You can delete these users or modify theirs password with associated buttons.
-![user4](http://www.parlonssecurite.com/raspadmin/user4.PNG)
-
-![user5](http://www.parlonssecurite.com/raspadmin/user5.PNG)
 
 ### Share management
-![share1](http://www.parlonssecurite.com/raspadmin/share1.PNG)
+This page list all available shares. You can modify them or add a new one :
+![share4](http://www.parlonssecurite.com/raspadmin/share4.PNG)
+
+
 ![share2](http://www.parlonssecurite.com/raspadmin/share2.PNG)
 ![share3](http://www.parlonssecurite.com/raspadmin/share3.PNG)
-![share4](http://www.parlonssecurite.com/raspadmin/share4.PNG)
+
