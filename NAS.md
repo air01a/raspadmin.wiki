@@ -25,9 +25,14 @@ dbfile=/etc/raspadmin/samba/smbdb
 ## Usage
 ### User management
 
+You can add users that will be able to access the CIFS shares by clicking on the "Add user" Button.
 ![user1](http://www.parlonssecurite.com/raspadmin/user1.PNG)
-![user2](http://www.parlonssecurite.com/raspadmin/user2.PNG)
+These users won't be able to access your raspberry pi through SSH or direct login. They will be only used for the shares. All these users are in the system grou nas. So, if you want to manage the rights on the directory, you just have to set the correct right for this group. See the right management section for more information.
+The panel for adding user is very simple, you have to set the username, the user comment and a password:
 ![user3](http://www.parlonssecurite.com/raspadmin/user3.PNG)
+The page show you the list of all created users :
+![user2](http://www.parlonssecurite.com/raspadmin/user2.PNG)
+You can delete these users or modify theirs password with associated buttons.
 ![user4](http://www.parlonssecurite.com/raspadmin/user4.PNG)
 ![user5](http://www.parlonssecurite.com/raspadmin/user5.PNG)
 
