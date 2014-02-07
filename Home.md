@@ -7,16 +7,16 @@ See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installati
 
 # Menu
 
-<p style="align:center"><a href="https://github.com/air01a/raspadmin/wiki/Installation"><img src="http://www.parlonssecurite.com/raspadmin/installation.png"></a>
+<p style="text-align:center"><a href="https://github.com/air01a/raspadmin/wiki/Installation"><img src="http://www.parlonssecurite.com/raspadmin/installation.png"></a><br />
 
 
-<a href="https://github.com/air01a/raspadmin/wiki/Module"><img src="http://www.parlonssecurite.com/raspadmin/modules.png"></a>
+<a href="https://github.com/air01a/raspadmin/wiki/Module"><img src="http://www.parlonssecurite.com/raspadmin/modules.png"></a><br />
 
 
-<a href="https://github.com/air01a/raspadmin/wiki/Security"><img src="http://www.parlonssecurite.com/raspadmin/security.png"></a>
+<a href="https://github.com/air01a/raspadmin/wiki/Security"><img src="http://www.parlonssecurite.com/raspadmin/security.png"></a><br />
 
 
-<a href="https://github.com/air01a/raspadmin/wiki/Write-your-own-module"><img src="http://www.parlonssecurite.com/raspadmin/dev.png"></a>
+<a href="https://github.com/air01a/raspadmin/wiki/Write-your-own-module"><img src="http://www.parlonssecurite.com/raspadmin/dev.png"></a><br />
 </p>
 ## Authentication
 You can connect to the interface using your pi account:
