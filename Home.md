@@ -7,9 +7,7 @@ See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installati
 
 # Menu
 
-<div style="display: block;
-    margin-left: auto;
-    margin-right: auto;"><a href="https://github.com/air01a/raspadmin/wiki/Installation"><img src="http://www.parlonssecurite.com/raspadmin/installation.png"></a><br />
+<p align="center"><a href="https://github.com/air01a/raspadmin/wiki/Installation"><img src="http://www.parlonssecurite.com/raspadmin/installation.png"></a><br />
 
 
 <a href="https://github.com/air01a/raspadmin/wiki/Module"><img src="http://www.parlonssecurite.com/raspadmin/modules.png"></a><br />
@@ -19,7 +17,7 @@ See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installati
 
 
 <a href="https://github.com/air01a/raspadmin/wiki/Write-your-own-module"><img src="http://www.parlonssecurite.com/raspadmin/dev.png"></a><br />
-</div>
+</p>
 ## Authentication
 You can connect to the interface using your pi account:
 <center>![status](http://www.parlonssecurite.com/raspadmin/intlogin.PNG)</center>
