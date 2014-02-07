@@ -39,6 +39,7 @@ If you click on the button "Add package", a popup will be displayed :
 
 On this popup, you can add a package by setting up its name, and fill all the links.
 If Pyload could not resolve the captcha by itself, a popup will be raised asking you to enter the captcha result:
+
 ![pyload1](http://www.parlonssecurite.com/raspadmin/captcha.PNG)
 
 ## Installation of pyload
