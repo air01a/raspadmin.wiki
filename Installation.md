@@ -3,7 +3,7 @@
 ## Install the software
 
 ```
-git clone https://github.com/air01a/rpi_admin.git
+git clone https://github.com/air01a/raspadmin.git
 cd raspadmin
 sudo ./installer
 ```
